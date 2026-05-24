@@ -1,0 +1,6 @@
+build/
+*.exe
+*.o
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
